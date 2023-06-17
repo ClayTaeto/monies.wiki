@@ -18,6 +18,33 @@ This module focuses on user security and offers a secure environment for contrac
 - **Unrecognized Login Notification**: Sends users a notification if there's a login attempt from an unrecognized device or location.
 
 
+## Required Webpages/UI
+
+1. **[Registration Page](Registration-Page.md)**: This page will be used for registering new users, both contractors and salespeople.
+   
+2. **[Login Page](Login-Page.md)**: This page will be used by registered users to log in.
+   
+3. **[Two-Factor Authentication Page](Two-Factor-Authentication-Page.md)**: This page will handle the two-factor authentication process.
+   
+4. **[Password Reset Page](Password-Reset-Page.md)**: This page will guide users to reset their forgotten password.
+   
+5. **[User Profile Page](User-Profile-Page.md)**: This page will show users' profile information and provide editability.
+   
+6. **[Logout Confirmation Page](Logout-Confirmation-Page.md)**: This page will confirm successful logouts.
+   
+7. **[Email Verification Page](Email-Verification-Page.md)**: This page will handle the process of email verification.
+   
+8. **[Admin Management Page](Admin-Management-Page.md)**: This page, accessible by admins, will be used for managing user accounts.
+   
+9. **[Password Change Page](Password-Change-Page.md)**: This page will be used by users to change their password.
+   
+10. **[Account Recovery Page](Account-Recovery-Page.md)**: This page will guide users to recover their compromised accounts.
+   
+11. **[Unrecognized Login Notification Page](Unrecognized-Login-Notification-Page.md)**: This page will inform users about unrecognized login attempts.
+
+Each link will redirect you to a detailed description of the respective user interface.
+
+
 ## API Endpoints
 
 Detailed API documentation can be found [here](User_Registration_and_Authentication_API_Documentation.md).
