@@ -4,7 +4,7 @@ monies is named after the currency in kingdom hearts. This wiki serves as a comp
 
 ## Table of Contents
 
-- [User Registration and Authentication](#user-registration-and-authentication)
+- [User Registration and Authentication](#User-Registration-Authentication)
 - [Contractor Management](#contractor-management)
 - [Salespeople Management](#salespeople-management)
 - [Payment Processing](#payment-processing)
@@ -12,7 +12,7 @@ monies is named after the currency in kingdom hearts. This wiki serves as a comp
 - [Reporting and Analytics](#reporting-and-analytics)
 - [Notifications and Communication](#notifications-and-communication)
 
-## [User Registration and Authentication](user-registration-authentication.md)
+## [User Registration and Authentication](User-Registration-Authentication)
 
 The module focuses on user security, ensuring a safe environment for contractors and salespeople to register and log in. Details regarding [Secure Registration](secure-registration.md), [Secure Login](secure-login.md), and [Profile Access Control](profile-access-control.md) can be found in the linked documents.
 
