@@ -1,3 +1,22 @@
+## Features
+
+- **Contractor Profile Creation**
+- **Contractor Profile Editing**
+- **Invoice Submission**
+- **Invoice Approval**
+- **Payment Processing**
+- **Payment History Tracking**
+- **Contractor-specific Reporting**
+- **Contractor Profile Deactivation**
+- **Contractor Profile Reactivation**
+- **Contractor Profile Search**
+- **Contractor Profile Permissions**
+- **Contractor Profile Notifications**
+- **Contractor Profile Audit Trail**
+- **Contractor Onboarding**
+
+## User Stories
+
 1. **Contractor Profile Creation**
    As an administrator, I want to be able to create contractor profiles, so that I can manage and track information about each contractor.
    - **Acceptance Criteria**
