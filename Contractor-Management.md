@@ -15,6 +15,62 @@
 - **Contractor Profile Audit Trail**
 - **Contractor Onboarding**
 
+## Required Webpages/UI
+
+Based on the user stories provided, here is a list of web pages required to meet these requirements:
+
+1. Contractor Profile Creation:
+   - Form Page: Allows the administrator to enter contractor details and save the profile.
+
+2. Contractor Profile Editing:
+   - Profile Edit Page: Displays the contractor's profile information and allows the administrator to modify and save the changes.
+
+3. Invoice Submission:
+   - Invoice Submission Form Page: Allows the contractor to enter invoice details and submit it.
+
+4. Invoice Approval:
+   - Pending Invoices List Page: Displays a list of pending invoices awaiting approval.
+   - Invoice Details Page: Shows the details of an invoice and provides options to approve or reject it.
+
+5. Payment Processing:
+   - Approved Invoices List Page: Displays a list of approved invoices awaiting payment processing.
+   - Payment Processing Page: Allows the administrator to initiate the payment process for each approved invoice.
+
+6. Payment History Tracking:
+   - Payment History Page: Shows a list of payments made to the contractor, including invoice details, payment date, and amount.
+
+7. Contractor-specific Reporting:
+   - Reporting Section Page: Provides access to contractor-related metrics and insights.
+   - Report Generation Page: Allows the administrator to specify filters or parameters to generate targeted reports.
+
+8. Contractor Profile Deactivation:
+   - Contractor Profile Page: Displays the contractor's profile information and provides options to deactivate it.
+
+9. Contractor Profile Reactivation:
+   - Deactivated Contractor Profiles List Page: Displays a list of deactivated contractor profiles.
+   - Contractor Reactivation Page: Allows the administrator to initiate the reactivation process for a deactivated profile.
+
+10. Contractor Profile Search:
+    - Search Page: Allows the administrator to search for contractor profiles based on various criteria.
+    - Search Results Page: Displays the matching contractor profiles based on the search criteria.
+
+11. Contractor Profile Permissions:
+    - Role Management Page: Enables the administrator to define and manage roles with different levels of access.
+    - Contractor Profile Permissions Page: Allows the administrator to assign roles and associated permissions to contractor profiles.
+
+12. Contractor Profile Notifications:
+    - Notification Preferences Page: Enables the contractor to configure their notification preferences.
+    - Email Notification System: Sends relevant notifications to contractors via email.
+
+13. Contractor Profile Audit Trail:
+    - Audit Trail Page: Displays the history of changes made to contractor profiles, including modifications, deletions, and restorations.
+
+14. Contractor Onboarding:
+    - Contractor Onboarding Page: Guides the contractor through the process of creating their profile and provides instructions.
+    - Account Registration Page: Allows administrators to register contractors and send them an email to initiate their onboarding process.
+
+
+
 ## User Stories
 
 1. **Contractor Profile Creation**
