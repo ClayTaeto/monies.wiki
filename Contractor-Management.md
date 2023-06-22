@@ -91,3 +91,12 @@
       - The system records all changes made to contractor profiles, including modifications, deletions, or restorations.
       - The audit trail includes details such as the user who made the change, the timestamp, and the nature of the change.
       - The audit trail is accessible within the contractor management module for review and analysis.
+
+
+14. **Contractor Onboarding**
+ As an administrator, I want to provide a streamlined onboarding process for contractors, so that they can easily create their profiles and start using the system.
+
+Acceptance Criteria
+- Administrators can register for a contractor an account account and send them an email that will begin their journey to receive login credentials.
+- The onboarding process includes guiding contractors to fill in their profile details.
+- Upon completion, contractors gain access to the system and can start using the features.
