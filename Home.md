@@ -4,7 +4,7 @@ monies is named after the currency in kingdom hearts. This wiki serves as a comp
 
 ## Table of Contents
 
-- [User Registration and Authentication](#User-Registration-Authentication)
+- [User Registration and Authentication](##User-Registration-Authentication)
 - [Contractor Management](#contractor-management)
 - [Salespeople Management](#salespeople-management)
 - [Payment Processing](#payment-processing)
